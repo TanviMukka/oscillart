@@ -1,8 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Sofia&family=Lobster&display=swap');
+
 #canvas {
     border: 5px solid black;
     height: 500px;
     width: 900px;
     margin-bottom: 2em;
+    background: rgb(232, 199, 205);
 }
 
 #container {
@@ -18,6 +21,8 @@
 
 .header {
     margin: 10px;
+    color: rgb(227, 90, 112);
+    font-family: 'Lobster', cursive;
 }
 
 #explaination {
@@ -32,4 +37,46 @@
     gap: 20px;
     width: 100%;
     max-width: 500px;
+    color: rgb(227, 90, 112);
+    font-family: 'Sofia', cursive;
+}
+
+.footer {
+    color: rgb(227, 90, 112);
+    font-family: 'Lobster', cursive;
+    margin-top: 20px;
+}
+
+.link {
+    color: rgb(227, 90, 112);
+    font-family: 'Lobster', cursive;
+    margin-bottom: 15px;
+}
+
+#submit, #record, #color, #input{
+    color: rgb(227, 90, 112);
+    background: white;
+    font-family: 'Sofia', cursive;
+    background-color: #ffe4e6;
+    border: 2px solid #fecdd3;
+    border-radius: 20px;
+    transition: all 0.2s ease;
+}
+
+input[type="range"] {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 6px;
+  background: #fecdd3;
+  border-radius: 4px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 24px;
+  background: #fda4af;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
 }
