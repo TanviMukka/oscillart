@@ -1,6 +1,6 @@
 # oscillart
 - a project built with the help of hack club's oscillart build jam
-- a javascript web app that turns audio sine waves into visual canvas art and music 
+- a javascript web app that turns typed musical notes into sine-wave art, with video recording
 
 ## features
 - generates real-time sine wave tones and custom musical melodies
